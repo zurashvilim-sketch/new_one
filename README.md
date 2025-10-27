@@ -1,2 +1,2 @@
 # new_one
-Git და GitHub საფუძვლები
+Git და GitHub N1
